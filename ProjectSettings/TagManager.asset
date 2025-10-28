@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Enemy
+  - Turret
+  - Solider
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Environment
+  - 2
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Ground
+    uniqueID: 1281693699
+    locked: 0
+  - name: Objects
+    uniqueID: 964579413
+    locked: 0
+  - name: Player
+    uniqueID: 2495040055
+    locked: 0
+  - name: Enemies
+    uniqueID: 636382037
+    locked: 0
+  - name: Projectiles
+    uniqueID: 4021158817
+    locked: 0
+  - name: UI
+    uniqueID: 2742646317
+    locked: 0
